@@ -14,7 +14,7 @@ header {
 
 section {
     background-color: white;
-    margin: 20px auto;
+    margin: 40px auto;
     padding: 20px;
     width: 80%;
     max-width: 800px;
@@ -32,6 +32,6 @@ ul {
 
 footer {
     text-align: center;
-    padding: 15px;
+    padding: 20px;
     background-color: #e6eef9;
 }
